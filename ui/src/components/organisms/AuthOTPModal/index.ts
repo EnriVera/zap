@@ -1,0 +1,1 @@
+export { AuthOTPModal } from "./AuthOTPModal";

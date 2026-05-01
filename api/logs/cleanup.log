@@ -1,0 +1,66 @@
+2026-04-30 12:20:33.998 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:20:33.999 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - STARTING FILE CLEANUP SCHEDULER
+2026-04-30 12:20:33.999 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - Execution time: 2026-04-30T12:20:33.999534600
+2026-04-30 12:20:33.999 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:20:33.999 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 1: Querying expired share tokens...
+2026-04-30 12:20:34.009 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - Found 0 expired token(s) to process
+2026-04-30 12:20:34.010 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - No expired tokens found. Exiting cleanup.
+2026-04-30 12:20:34.010 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:20:34.010 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - CLEANUP COMPLETED - No action needed
+2026-04-30 12:20:34.010 [http-nio-8080-exec-1] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:21:48.703 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:21:48.704 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - STARTING FILE CLEANUP SCHEDULER
+2026-04-30 12:21:48.704 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Execution time: 2026-04-30T12:21:48.704889200
+2026-04-30 12:21:48.704 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:21:48.704 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 1: Querying expired share tokens...
+2026-04-30 12:21:48.706 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Found 1 expired token(s) to process
+2026-04-30 12:21:48.706 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Breakdown: 1 file tokens, 0 folder tokens
+2026-04-30 12:21:48.706 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 2: Collecting file IDs from expired tokens...
+2026-04-30 12:21:48.707 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Collected 1 unique file ID(s) from expired tokens
+2026-04-30 12:21:48.707 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 3: Deleting expired tokens from database...
+2026-04-30 12:21:48.718 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Token deletion results: 1 deleted, 0 failed
+2026-04-30 12:21:48.718 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 4: Checking for orphaned files...
+2026-04-30 12:21:48.735 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Found 1 file(s) metadata to evaluate
+2026-04-30 12:21:48.751 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler -   File Ivy wallet.pptx is ORPHANED (no active tokens) - scheduling deletion
+2026-04-30 12:21:48.907 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler -     ✓ Deleted S3 object: s3Key=uploads/b5b7a9d1-8a92-41d9-8eef-53b0db1984a7/afaa0f8a-36e8-484a-8ea0-c07daa005c2e/Ivy wallet.pptx
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler -     ✓ Deleted file metadata: id=afaa0f8a-36e8-484a-8ea0-c07daa005c2e
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Orphan cleanup results: S3 deleted=1, DB deleted=1, Skipped=0
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - CLEANUP SUMMARY
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Expired tokens processed: 1
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Tokens deleted from DB:   1
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Tokens failed to delete:  0
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - S3 files deleted:        1
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - DB records deleted:      1
+2026-04-30 12:21:48.910 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Files skipped (active):   0
+2026-04-30 12:21:48.911 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - Execution completed at:   2026-04-30T12:21:48.911823300
+2026-04-30 12:21:48.911 [http-nio-8080-exec-10] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:33:55.036 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:33:55.037 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - STARTING FILE CLEANUP SCHEDULER
+2026-04-30 12:33:55.037 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Execution time: 2026-04-30T12:33:55.037106900
+2026-04-30 12:33:55.037 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:33:55.037 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 1: Querying expired share tokens...
+2026-04-30 12:33:55.045 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Found 1 expired token(s) to process
+2026-04-30 12:33:55.045 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Breakdown: 1 file tokens, 0 folder tokens
+2026-04-30 12:33:55.045 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 2: Collecting file IDs from expired tokens...
+2026-04-30 12:33:55.046 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Collected 1 unique file ID(s) from expired tokens
+2026-04-30 12:33:55.046 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 3: Deleting expired tokens from database...
+2026-04-30 12:33:55.058 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Token deletion results: 1 deleted, 0 failed
+2026-04-30 12:33:55.058 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - STEP 4: Checking for orphaned files...
+2026-04-30 12:33:55.075 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Found 1 file(s) metadata to evaluate
+2026-04-30 12:33:55.094 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler -   File Ivy wallet.pptx is ORPHANED (no active tokens) - scheduling deletion
+2026-04-30 12:33:55.320 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler -     ✓ Deleted S3 object: s3Key=uploads/b5b7a9d1-8a92-41d9-8eef-53b0db1984a7/01b1496d-f1ac-48d4-b3b8-3b447d67dfc2/Ivy wallet.pptx
+2026-04-30 12:33:55.323 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler -     ✓ Deleted file metadata: id=01b1496d-f1ac-48d4-b3b8-3b447d67dfc2
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Orphan cleanup results: S3 deleted=1, DB deleted=1, Skipped=0
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - CLEANUP SUMMARY
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Expired tokens processed: 1
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Tokens deleted from DB:   1
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Tokens failed to delete:  0
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - S3 files deleted:        1
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - DB records deleted:      1
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Files skipped (active):   0
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - Execution completed at:   2026-04-30T12:33:55.324279300
+2026-04-30 12:33:55.324 [http-nio-8080-exec-3] INFO  c.e.z.a.s.FileCleanupScheduler - ========================================

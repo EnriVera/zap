@@ -1,0 +1,1 @@
+export { ZapLogo } from "./ZapLogo";

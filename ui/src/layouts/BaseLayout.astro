@@ -1,0 +1,29 @@
+---
+import "../styles/global.css";
+import faviconSvg from "/favicon.svg?url";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Zap — Send files. Get a link. Done.",
+  description = "Subí archivos. Conseguí un link. Listo.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href={faviconSvg} />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <div id="root"><slot /></div>
+  </body>
+</html>

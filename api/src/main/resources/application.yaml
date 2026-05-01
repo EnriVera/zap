@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: zap
+  profiles:
+    active: local
+  datasource:
+    url: jdbc:postgresql://localhost:5432/zap
+    username: zap_user
+    password: zap_password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:zap-secret-key-minimo-256-bits-para-firmar-tokens}
+    expiration: 86400000  # 24 horas en ms
+  s3:
+    bucket: ${S3_BUCKET:zap-files}
+    region: ${AWS_REGION:us-east-1}
+    access-key: ${AWS_ACCESS_KEY:}
+    secret-key: ${AWS_SECRET_KEY:}
+    presigned-url-expiration: 300  # 5 minutos
+    endpoint: ${AWS_ENDPOINT:}  # Para S3 compatible (MinIO, etc)
+  email:
+    from: ${MAIL_FROM:noreply@zap.com}

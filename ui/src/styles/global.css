@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@import "@fontsource/syne/700.css";
+@import "@fontsource/syne/800.css";
+@import "@fontsource/dm-sans/300.css";
+@import "@fontsource/dm-sans/400.css";
+@import "@fontsource/dm-sans/500.css";
+@import "@fontsource/dm-sans/600.css";
+
+@theme {
+  --color-bg: #f7f5f1;
+  --color-bg-soft: #faf8f5;
+  --color-bg-mute: #fdfcfa;
+  --color-surface: #ffffff;
+
+  --color-ink: #1c1917;
+  --color-ink-muted: #6b6560;
+  --color-ink-soft: #b0aa9e;
+  --color-ink-faint: #c8c2ba;
+  --color-ink-disabled: #a09890;
+
+  --color-line: #ede9e2;
+  --color-line-strong: #e2ddd7;
+  --color-line-stronger: #d4cfc8;
+
+  --color-fill: #f0ece6;
+  --color-fill-soft: #edeae5;
+  --color-fill-hover: #e8e2da;
+
+  --color-accent: oklch(0.72 0.15 55);
+  --color-accent-strong: oklch(0.55 0.15 55);
+  --color-accent-deep: oklch(0.50 0.15 55);
+  --color-accent-bg: oklch(0.97 0.05 75);
+  --color-accent-bg-active: oklch(0.96 0.06 75);
+
+  --color-danger: oklch(0.6 0.18 25);
+  --color-danger-deep: oklch(0.5 0.18 25);
+  --color-danger-bg: #f5ebe9;
+
+  --color-success: oklch(0.6 0.14 145);
+  --color-success-deep: oklch(0.4 0.12 145);
+  --color-success-bg: oklch(0.93 0.06 145);
+
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --animate-fade-in: fadeIn 0.3s ease;
+  --animate-scale-in: scaleIn 0.2s ease;
+  --animate-slide-up: slideUp 0.2s ease;
+  --animate-spin-fast: spin 0.7s linear infinite;
+  --animate-pulse-soft: pulseSoft 1.4s ease-in-out infinite;
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  @keyframes pulseSoft {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--color-bg);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--color-line-stronger); border-radius: 99px; }
+}

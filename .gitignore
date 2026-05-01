@@ -1,0 +1,12 @@
+# ai files
+.agent/
+.claude/
+.config/
+
+# environment variables
+.env
+
+# agent files
+AGENTS.md
+CLAUDE.md
+CONTEXT.md

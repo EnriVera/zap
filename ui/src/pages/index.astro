@@ -1,0 +1,10 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+  <script>
+    const lang = navigator.language.toLowerCase().startsWith("es") ? "es" : "en";
+    window.location.replace(`/${lang}/`);
+  </script>
+</BaseLayout>

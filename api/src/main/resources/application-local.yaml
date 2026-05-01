@@ -1,0 +1,27 @@
+# Development configuration
+# Create a application-local.yaml with these values
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/zap
+    username: zap_user
+    password: zap_password
+  mail:
+    host: localhost
+    port: 1025
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: zap-secret-key-minimo-256-bits-para-firmar-tokens
+  s3:
+    bucket: zap-files
+    region: us-east-1
+    access-key: minioadmin
+    secret-key: minioadmin
+    presigned-url-expiration: 300
+    endpoint: http://localhost:9000
+  email:
+    from: noreply@zap.com
