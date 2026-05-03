@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="Zap" width="1000" />
+  <img src="assets/logo.png" alt="Zap" width="1000" />
 </p>
 
 <p align="center">
